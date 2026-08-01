@@ -1,0 +1,7 @@
+joblib==1.5.1  # only required to perform simulations
+matplotlib==3.10.5
+numpy==2.2.6
+pandas==2.3.1
+scipy==1.16.1
+
+# pip install -r requirements.txt
