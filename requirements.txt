@@ -1,3 +1,4 @@
+jinja2==3.1.6
 joblib==1.5.1  # only required to perform simulations
 matplotlib==3.10.5
 numpy==2.2.6
